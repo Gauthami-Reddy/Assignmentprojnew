@@ -13,6 +13,8 @@ import pages.SearchPage;
 
 public class SearchProductStep {
 
+	
+	
     WebDriver driver;
 
     SearchPage searchPage;
